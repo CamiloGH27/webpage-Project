@@ -15,17 +15,17 @@
 
 <body>
 
-    <!--  HEADER  -->
+    <!-- HEADER -->
     <header>
 
-        <!-- Restaurant Logo / Name -->
         <div class="logo">
             <h1>International Restaurant</h1>
         </div>
 
         <!-- Main Navigation -->
         <nav>
-            <ul>
+            <ul id="main-nav">
+                <li><a href="login.html">Sign In</a></li>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="menu.html">Menu</a></li>
                 <li><a href="order.html">Order Online</a></li>
@@ -35,7 +35,7 @@
     </header>
 
 
-    <!--  MAIN CONTENT  -->
+    <!-- MAIN CONTENT -->
     <main>
 
         <!-- Order Introduction -->
@@ -51,12 +51,12 @@
         </section>
 
 
-        <!--  ORDER FORM  -->
+        <!-- ORDER FORM -->
         <section id="order-section">
 
             <h2>Your Order</h2>
-
-            <form id="order-form">
+            <p id="login-required">Checking your login...</p>
+            <form id="order-form" hidden>
 
                 <!-- Customer Information -->
                 <fieldset>
@@ -118,100 +118,23 @@
                 </fieldset>
 
 
-                <!-- Dish Selection -->
-                <fieldset>
+                <
 
-                    <legend>Select Your Dishes</legend>
+                <!-- Shopping Cart Summary -->
+                <fieldset id="cart-summary">
 
-                    <!-- First Dish -->
-                    <div class="order-item">
+                    <legend>Your Order</legend>
 
-                        <label for="dish-1">Select a Dish:</label>
+                    <p id="menu-loading">Loading your cart...</p>
 
-                        <select id="dish-1" name="dish-1" required>
-
-                            <option value="">-- Choose a dish --</option>
-
-                            <optgroup label="Appetizers">
-                                <option value="appetizer-1">Appetizer 1</option>
-                                <option value="appetizer-2">Appetizer 2</option>
-                            </optgroup>
-
-                            <optgroup label="Main Courses">
-                                <option value="main-1">Main Course 1</option>
-                                <option value="main-2">Main Course 2</option>
-                            </optgroup>
-
-                            <optgroup label="Desserts">
-                                <option value="dessert-1">Dessert 1</option>
-                                <option value="dessert-2">Dessert 2</option>
-                            </optgroup>
-
-                            <optgroup label="Beverages">
-                                <option value="beverage-1">Beverage 1</option>
-                                <option value="beverage-2">Beverage 2</option>
-                            </optgroup>
-
-                        </select>
-
-                        <label for="quantity-1">Quantity:</label>
-
-                        <input
-                            type="number"
-                            id="quantity-1"
-                            name="quantity-1"
-                            min="1"
-                            value="1"
-                            required
-                        >
-
+                    <div id="cart-items">
+                        <!-- Cart items will be displayed here -->
                     </div>
 
-
-                    <!-- Second Dish -->
-                    <div class="order-item">
-
-                        <label for="dish-2">Select Another Dish:</label>
-
-                        <select id="dish-2" name="dish-2">
-
-                            <option value="">-- Choose a dish --</option>
-
-                            <optgroup label="Appetizers">
-                                <option value="appetizer-1">Appetizer 1</option>
-                                <option value="appetizer-2">Appetizer 2</option>
-                            </optgroup>
-
-                            <optgroup label="Main Courses">
-                                <option value="main-1">Main Course 1</option>
-                                <option value="main-2">Main Course 2</option>
-                            </optgroup>
-
-                            <optgroup label="Desserts">
-                                <option value="dessert-1">Dessert 1</option>
-                                <option value="dessert-2">Dessert 2</option>
-                            </optgroup>
-
-                            <optgroup label="Beverages">
-                                <option value="beverage-1">Beverage 1</option>
-                                <option value="beverage-2">Beverage 2</option>
-                            </optgroup>
-
-                        </select>
-
-                        <label for="quantity-2">Quantity:</label>
-
-                        <input
-                            type="number"
-                            id="quantity-2"
-                            name="quantity-2"
-                            min="1"
-                            value="1"
-                        >
-
-                    </div>
+                    <p id="cart-total">Total: $0.00</p>
 
                 </fieldset>
+
 
 
                 <!-- Special Instructions -->
@@ -234,6 +157,9 @@
 
 
                 <!-- Order Submission -->
+                
+                <p id="order-status"></p>
+
                 <button type="submit">Place Order</button>
 
             </form>
@@ -243,7 +169,7 @@
     </main>
 
 
-    <!--  FOOTER  -->
+    <!-- FOOTER -->
     <footer>
 
         <p>&copy; 2026 International Restaurant. All rights reserved.</p>
@@ -252,5 +178,9 @@
 
     </footer>
 
+
+    <!-- Order JavaScript -->
+    <script type="module" src="./js/order.js"></script>
+    <script type="module" src="./js/navigation.js"></script>
 </body>
 </html>

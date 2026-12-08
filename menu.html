@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Page configuration -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website information -->
+    <title>Our Menu | International Restaurant</title>
+    <meta name="description" content="Explore our international food menu, discover different cuisines, and find your favorite dishes.">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <!-- Restaurant Logo / Name -->
+        <div class="logo">
+            <h1>International Restaurant</h1>
+        </div>
+
+        <!-- Main Navigation -->
+        <nav>
+        <ul id="main-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="order.html">Order Online</a></li>
+            <li><a href="login.html">Sign In</a></li>
+        </ul>
+        </nav>
+        <button type="button" id="cart-toggle">
+        Cart (<span id="cart-count">0</span>) </button>
+    </header>
+    <!-- SHOPPING CART -->
+<section id="cart-panel" hidden>
+
+    <h2>Shopping Cart</h2>
+
+    <button type="button" id="cart-close">
+        Close Cart
+    </button>
+
+    <div id="cart-items">
+        <p>Your cart is empty.</p>
+    </div>
+
+    <p id="cart-total">Total: $0.00</p>
+
+    <button type="button" id="checkout-button">
+        Proceed to Checkout
+    </button>
+
+</section>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- Menu Introduction -->
+        <section id="menu-introduction">
+
+            <h2>Our Menu</h2>
+
+            <p>
+                Explore our selection of international dishes,
+                prepared with flavors and traditions from around
+                the world.
+            </p>
+
+        </section>
+
+
+        <!-- Menu Search -->
+        <section id="Menu-search">
+
+            <h2>Find Your Favorite Dish</h2>
+
+            <label for="dish-search">Search dishes:</label>
+
+            <input
+                type="search"
+                id="dish-search"
+                name="dish-search"
+                placeholder="Enter a dish name..."
+            >
+
+        </section>
+
+
+        <!-- APPETIZERS -->
+        <section id="appetizers">
+
+            <h2>Appetizers</h2>
+
+            <!-- Dishes loaded from Firebase -->
+            <div id="appetizers-list" class="dish-list">
+                <p>Loading dishes...</p>
+            </div>
+
+        </section>
+
+
+        <!-- MAIN COURSES -->
+        <section id="main-courses">
+
+            <h2>Main Courses</h2>
+
+            <!-- Dishes loaded from Firebase -->
+            <div id="main-courses-list" class="dish-list">
+                <p>Loading dishes...</p>
+            </div>
+
+        </section>
+
+
+        <!-- DESSERTS -->
+        <section id="desserts">
+
+            <h2>Desserts</h2>
+
+            <!-- Dishes loaded from Firebase -->
+            <div id="desserts-list" class="dish-list">
+                <p>Loading dishes...</p>
+            </div>
+
+        </section>
+
+
+        <!-- BEVERAGES -->
+        <section id="beverages">
+
+            <h2>Beverages</h2>
+
+            <!-- Dishes loaded from Firebase -->
+            <div id="beverages-list" class="dish-list">
+                <p>Loading dishes...</p>
+            </div>
+
+        </section>
+
+
+        <!-- Order Call to Action -->
+        <section id="order-call-to-action">
+
+            <h2>Ready to Order?</h2>
+
+            <p>
+                Choose your favorite dishes and place your order!
+            </p>
+
+            <a href="order.html">Order Now</a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>&copy; 2026 International Restaurant. All rights reserved.</p>
+
+        <p>Follow us on social media!</p>
+
+    </footer>
+
+
+    <!-- Firebase Menu Functionality -->
+    <script type="module" src="./js/scripts.js"></script>
+    <script type="module" src="./js/navigation.js"></script>
+</body>
+</html>

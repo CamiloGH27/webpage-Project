@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - International Restaurant</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>International Restaurant</h1>
+        <nav>
+        <ul id="main-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="order.html">Order Online</a></li>
+            <li><a href="login.html">Sign In</a></li>
+         </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="login-container">
+            <h2>Welcome Back!</h2>
+            <p>Sign in with your Google account to place orders and view your order history.</p>
+
+            <button id="google-login" type="button">
+                Sign in with Google
+            </button>
+
+            <p id="login-status"></p>
+        </section>
+    </main>
+
+    <script type="module" src="./js/auth.js"></script>
+    <script type="module" src="./js/navigation.js"></script>
+</body>
+</html>

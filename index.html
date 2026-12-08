@@ -24,12 +24,13 @@
         </div>
 
         <!-- Main Navigation -->
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="js/pages/menu.html">Menu</a></li>
-                <li><a href="js/pages/order.html">Order Online</a></li>
-            </ul>
+      <nav>
+        <ul id="main-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="order.html">Order Online</a></li>
+            <li><a href="login.html">Sign In</a></li>
+        </ul>
         </nav>
 
     </header>
@@ -126,6 +127,30 @@
         <p>Follow us on social media!</p>
 
     </footer>
+<script type="module">
+    import { collection, getDocs }
+        from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
 
+    import { db } from "./js/database.js";
+
+    async function testDatabase() {
+        try {
+            const snapshot = await getDocs(collection(db, "Menu"));
+
+            console.log("Firestore database connected!");
+            console.log("Number of dishes:", snapshot.size);
+
+            snapshot.forEach((doc) => {
+                console.log(doc.id, doc.data());
+            });
+
+        } catch (error) {
+            console.error("Database error:", error);
+        }
+    }
+
+    testDatabase();
+</script>
+<script type="module" src="./js/navigation.js"></script>
 </body>
 </html>
