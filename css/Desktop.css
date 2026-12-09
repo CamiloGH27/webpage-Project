@@ -14,6 +14,10 @@ body{
     min-height: 100vh;
 }
 
+#slideshow-img {
+    transition: opacity 0.5s ease-in-out;
+}
+
 section, footer, .logo {
     display: block;        /* Keeps sections stacking top-to-bottom */
     user-select: none;

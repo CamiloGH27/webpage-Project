@@ -110,11 +110,54 @@
 
             <h2>Featured Dishes</h2>
 
-            <img id="slideshow-img" src="" alt="Featured Dish" style="width: 100%; max-height: 350px; object-fit: cover; border-radius: 8px;">
+            <img id="slideshow-img" src="imgs/dishes/beef.jfif" alt="Featured Dish">
 
             <p>Explore our menu and discover your next favorite dish!</p>
 
             <a href="menu.html">Explore Our Menu</a>
+
+            <script>
+                var imglist = [
+                { image: "imgs/dishes/beef.jfif" },
+                { image: "imgs/dishes/bolognaise.jfif" },
+                { image: "imgs/dishes/brule.jfif" },
+                { image: "imgs/dishes/bruscheta.jfif" },
+                { image: "imgs/dishes/butter-chicken.jfif" },
+                { image: "imgs/dishes/cheesecake.jfif" },
+                { image: "imgs/dishes/chicken-gyoza.jfif" },
+                { image: "imgs/dishes/chicken-taquitos.jfif" },
+                { image: "imgs/dishes/chicken-teriyaki.jpg" },
+                { image: "imgs/dishes/churros.jfif" },
+                { image: "imgs/dishes/enchiladas.jfif" },
+                { image: "imgs/dishes/espanakopita.jfif" },
+                { image: "imgs/dishes/horchata.jfif" },
+                { image: "imgs/dishes/lemonade.jfif" },
+                { image: "imgs/dishes/mango.jfif" },
+                { image: "imgs/dishes/matcha.jfif" },
+                { image: "imgs/dishes/mochi.jfif" },
+                { image: "imgs/dishes/samosas.jfif" },
+                { image: "imgs/dishes/soda.jfif" },
+                { image: "imgs/dishes/tiramisu.jfif" }
+                ];
+                let num_p = 0;
+                const rE = document.querySelector("#slideshow-img");
+                function swappic(){
+                    rE.style.opacity = 0;
+                    
+                    if(num_p >= imglist.length - 1){
+                        num_p = 0;
+                    }
+                    else{
+                    num_p++;
+                    }
+
+                    setTimeout(function() {
+                    rE.setAttribute('src', imglist[num_p].image);
+                    rE.style.opacity = 1;
+                    }, 500);
+                }
+				setInterval(swappic, 3000);
+			</script>
 
         </section>
 
