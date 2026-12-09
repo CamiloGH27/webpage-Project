@@ -10,7 +10,7 @@
     <!-- Website information -->
     <title>International Restaurant</title>
     <meta name="description" content="Discover international cuisine and explore our restaurant menu.">
-
+    <link rel="stylesheet" href="css/Desktop.css">
 </head>
 
 <body>
@@ -61,7 +61,7 @@
             <h2>About Us</h2>
 
             <p>
-                <!-- Add your restaurant's history and introduction here -->
+             text    <!-- Add your restaurant's history and introduction here -->
             </p>
 
         </section>
@@ -73,9 +73,9 @@
             <h2>Business Hours</h2>
 
             <ul>
-                <li>Monday - Friday: [Opening Hours]</li>
-                <li>Saturday: [Opening Hours]</li>
-                <li>Sunday: [Opening Hours]</li>
+                <li>Monday - Friday: 9 am - 3pm</li>
+                <li>Saturday: 11 am - 3pm</li>
+                <li>Sunday: 9am - 5pm</li>
             </ul>
 
         </section>
@@ -86,9 +86,9 @@
 
             <h2>Contact Us</h2>
 
-            <p>Address: [Restaurant Address]</p>
-            <p>Phone: [Restaurant Phone]</p>
-            <p>Email: [Restaurant Email]</p>
+            <p>Address: 5118 W Pike Plaza Rd, Indianapolis, IN 46254</p>
+            <p>Phone: 1-800-555-9675</p>
+            <p>Email: InternationalRestaurant@gmail.com</p>
 
         </section>
 
@@ -98,7 +98,9 @@
 
             <h2>Find Us</h2>
 
-            <!-- Google Maps embed will go here -->
+            <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3063.784588373464!2d-86.2488583!3d39.8342471!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x886b575283abfbed%3A0x1bc5343f36ede7ec!2sInternational%20Restaurant%20Inc!5e0!3m2!1sen!2sus!4v1796778180901!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
 
         </section>
 
@@ -108,7 +110,7 @@
 
             <h2>Featured Dishes</h2>
 
-            <!-- Featured food images and descriptions will go here -->
+            <img id="slideshow-img" src="" alt="Featured Dish" style="width: 100%; max-height: 350px; object-fit: cover; border-radius: 8px;">
 
             <p>Explore our menu and discover your next favorite dish!</p>
 
@@ -135,7 +137,7 @@
 
     async function testDatabase() {
         try {
-            const snapshot = await getDocs(collection(db, "Menu"));
+            const snapshot = await getDocs(collection(db, "Menu"));    
 
             console.log("Firestore database connected!");
             console.log("Number of dishes:", snapshot.size);

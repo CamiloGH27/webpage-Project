@@ -1,0 +1,134 @@
+:root{
+    --color-body: #FFFDD0;
+    --color-block: black;
+    --color-text: white;
+}
+
+
+body{
+    background-color: var(--color-body);
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+section, footer, .logo {
+    display: block;        /* Keeps sections stacking top-to-bottom */
+    user-select: none;
+
+    background-color: var(--color-block);
+    color: var(--color-text);
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+}
+
+#location {
+    width: 80vw;         /* Scales with the viewport width */
+    max-width: 800px;    /* Caps the size on wide monitors */
+}
+
+.map-container iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 8px;
+    display: block;
+}
+
+#appetizers, #main-courses, #desserts, #beverages {
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box; /* Includes padding and border inside the 23% width */
+    width: 23%;             /* Forces all 4 boxes to the exact same width on 1 line */
+    padding: 8px 12px;
+    margin-right: 1%;       /* Small even gap between boxes */
+}
+
+/* Removes extra margin on the last box so all 4 stay on one line */
+#beverages {
+    margin-right: 0;
+}
+
+/* Shrinks the heading so "Main Courses" stays on 1 line and matches the others' height */
+#appetizers h2, #main-courses h2, #desserts h2, #beverages h2 {
+    font-size: 1.5vw;
+    margin: 0;
+}
+
+/* Shrinks the dish content inside each box */
+.dish-list {
+    font-size: 0.9rem;
+}
+
+section h2 {
+    font-size: 3vw;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 0;
+}
+
+img {
+    max-width: 100%;
+    max-height: 40vh;
+    display: block;
+    object-fit: cover;   /* Crops cleanly without stretching or squishing */
+    border-radius: 8px;
+    display: block;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+a:hover{
+    text-decoration: none;
+    color: gray;
+}
+
+ol, ul{
+    color: var(--color-text);
+    font-weight:100px;
+}
+
+
+
+
+
+
+
+#main-nav {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+
+    background-color: var(--color-block);
+    border-color: white;
+    border-style: solid;
+    font-weight: bold;
+}
+
+#main-nav li {
+    display: inline-flex; 
+    align-items: center;
+    margin-right: 25px;   
+}
+
+#main-nav li::before {
+    content: ""; 
+    width: 12vw;
+    height: 4vh;
+    margin-right: 8px;  
+    background-repeat: no-repeat; 
+    background-size: contain; 
+}
+
+
+
