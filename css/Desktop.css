@@ -169,7 +169,8 @@ button:hover {
 }
 
 input[type="search"],
-#dish-search, input[type="email"], input[type="text"], input[type="tel"] {
+#dish-search, input[type="email"], input[type="text"], input[type="tel"],
+#customer-phone, #customer-email, #customer-name {
     background-color: var(--color-block);
     color: var(--color-text);
     border: 2px solid #ffffff;
@@ -182,16 +183,16 @@ input[type="search"],
 
 /* Styles the "Enter a dish name..." placeholder text */
 input[type="search"]::placeholder,
-#dish-search::placeholder, input[type="email"], input[type="text"], input[type="tel"], 
-#customer-phone:focus, #customer-name:focus, #customer-email:focus{
+#dish-search::placeholder, input[type="email"]::placeholder, input[type="text"]::placeholder, input[type="tel"]::placeholder, 
+#customer-phone::placeholder, #customer-email::placeholder, #customer-name::placeholder{
     color: #cccccc;
 }
 
 /* Highlights the search box in cream when typing */
 input[type="search"]:focus,
-#dish-search:focus, input[type="email"], #customer-email:focus,
-input[type="tel"], #customer-phone:focus,
-input[type="text"], #customer-name:focus {
+#dish-search:focus, input[type="email"]:focus, #customer-email:focus,
+input[type="tel"]:focus, #customer-phone:focus,
+input[type="text"]:focus, #customer-name:focus {
     border-color: var(--color-body);
     box-shadow: 0 0 6px var(--color-body);
 }
