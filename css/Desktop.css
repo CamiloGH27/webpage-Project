@@ -93,6 +93,8 @@ img {
     margin-right: auto;
 }
 
+/* Animates the image slideshow */
+
 #slideshow-img {
     transition: opacity 0.5s ease-in-out;
 }

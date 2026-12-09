@@ -61,7 +61,7 @@
             <h2>About Us</h2>
 
             <p>
-             we are a restaurant that strives on bringing international cuisines. [placeholder text]    <!-- Add your restaurant's history and introduction here -->
+             we are a restaurant that strives on bringing international cuisines.    <!-- Add your restaurant's history and introduction here -->
             </p>
 
         </section>
@@ -117,6 +117,9 @@
 
 
             <script>
+
+                // Image database (should be pulled from firestore)
+
                 var imglist = [
                 { image: "imgs/dishes/beef.jfif" },
                 { image: "imgs/dishes/bolognaise.jfif" },
@@ -139,6 +142,9 @@
                 { image: "imgs/dishes/soda.jfif" },
                 { image: "imgs/dishes/tiramisu.jfif" }
                 ];
+
+                // Code that cycles images
+
                 let num_p = 0;
                 const rE = document.querySelector("#slideshow-img");
                 function swappic(){
