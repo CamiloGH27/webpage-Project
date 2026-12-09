@@ -138,6 +138,13 @@ a:hover{
     background-size: contain; 
 }
 
+/* table */
+
+table {
+    text-align: center;
+    margin-left: auto; 
+    margin-right: auto;
+}
 
 /* Keeps shopping cart hidden despite formating*/
 [hidden] {
