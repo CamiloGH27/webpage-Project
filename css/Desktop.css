@@ -14,12 +14,10 @@ body{
     min-height: 100vh;
 }
 
-#slideshow-img {
-    transition: opacity 0.5s ease-in-out;
-}
 
+/* General Formating */
 section, footer, .logo {
-    display: block;        /* Keeps sections stacking top-to-bottom */
+    display: block;        
     user-select: none;
 
     background-color: var(--color-block);
@@ -34,9 +32,18 @@ section, footer, .logo {
     margin-right: auto;
 }
 
+section h2 {
+    font-size: 3vw;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 0;
+}
+
+/* Google maps formating */
 #location {
-    width: 80vw;         /* Scales with the viewport width */
-    max-width: 800px;    /* Caps the size on wide monitors */
+    width: 80vw;         
+    max-width: 800px;    
 }
 
 .map-container iframe {
@@ -48,50 +55,49 @@ section, footer, .logo {
     display: block;
 }
 
+/* Menu Formating */
 #appetizers, #main-courses, #desserts, #beverages {
     display: inline-block;
     vertical-align: top;
-    box-sizing: border-box; /* Includes padding and border inside the 23% width */
-    width: 23%;             /* Forces all 4 boxes to the exact same width on 1 line */
+    box-sizing: border-box; 
+    width: 23%;             
     padding: 8px 12px;
-    margin-right: 1%;       /* Small even gap between boxes */
+    margin-right: 1%;
 }
 
-/* Removes extra margin on the last box so all 4 stay on one line */
+
 #beverages {
     margin-right: 0;
 }
 
-/* Shrinks the heading so "Main Courses" stays on 1 line and matches the others' height */
+
 #appetizers h2, #main-courses h2, #desserts h2, #beverages h2 {
     font-size: 1.5vw;
     margin: 0;
 }
 
-/* Shrinks the dish content inside each box */
+
 .dish-list {
     font-size: 0.9rem;
 }
 
-section h2 {
-    font-size: 3vw;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-top: 0;
-}
-
+/* Image formating and scaling*/
 img {
     max-width: 100%;
     max-height: 40vh;
     display: block;
-    object-fit: cover;   /* Crops cleanly without stretching or squishing */
+    object-fit: cover;  
     border-radius: 8px;
     display: block;
     margin-left: auto;
     margin-right: auto;
 }
 
+#slideshow-img {
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Hyper link formating*/
 a{
     color: white;
     text-decoration: none;
@@ -103,17 +109,7 @@ a:hover{
     color: gray;
 }
 
-ol, ul{
-    color: var(--color-text);
-    font-weight:100px;
-}
-
-
-
-
-
-
-
+/* Formating nav bar*/
 #main-nav {
     padding: 0;
     margin: 0;
@@ -141,11 +137,12 @@ ol, ul{
 }
 
 
-
+/* Keeps shopping cart hidden despite formating*/
 [hidden] {
     display: none !important;
 }
 
+/* Apply Formating to buttons and search boxes*/
 button {
     background-color: var(--color-block);
     color: var(--color-text);
@@ -158,8 +155,8 @@ button {
 }
 
 button:hover {
-    background-color: var(--color-body); /* Cream highlight on hover */
-    color: var(--color-block);           /* Black text for readability */
+    background-color: var(--color-body);
+    color: var(--color-block);
 }
 
 input[type="search"],
