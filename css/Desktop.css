@@ -142,3 +142,47 @@ ol, ul{
 
 
 
+[hidden] {
+    display: none !important;
+}
+
+button {
+    background-color: var(--color-block);
+    color: var(--color-text);
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+button:hover {
+    background-color: var(--color-body); /* Cream highlight on hover */
+    color: var(--color-block);           /* Black text for readability */
+}
+
+input[type="search"],
+#dish-search {
+    background-color: var(--color-block);
+    color: var(--color-text);
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Styles the "Enter a dish name..." placeholder text */
+input[type="search"]::placeholder,
+#dish-search::placeholder {
+    color: #cccccc;
+}
+
+/* Highlights the search box in cream when typing */
+input[type="search"]:focus,
+#dish-search:focus {
+    border-color: var(--color-body);
+    box-shadow: 0 0 6px var(--color-body);
+}
