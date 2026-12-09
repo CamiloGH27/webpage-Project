@@ -28,6 +28,10 @@ section, footer, .logo {
     border-radius: 8px;
     padding: 15px 20px;
     margin-bottom: 20px;
+
+    text-align: center;
+    margin-left: auto; 
+    margin-right: auto;
 }
 
 #location {
@@ -84,6 +88,8 @@ img {
     object-fit: cover;   /* Crops cleanly without stretching or squishing */
     border-radius: 8px;
     display: block;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 a{
